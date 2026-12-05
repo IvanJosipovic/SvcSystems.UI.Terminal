@@ -21,7 +21,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Avalonia" Version="12.2.0" />
+    <PackageReference Include="Avalonia" Version="12.2.1" />
     <PackageReference Include="XTerm.NET" Version="3.0.3" />
   </ItemGroup>
 
